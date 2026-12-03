@@ -124,6 +124,7 @@ public:
 				p = p->next_;
 			}
 		}
+		return false;
 	}
 
 	//链表节点输出函数
