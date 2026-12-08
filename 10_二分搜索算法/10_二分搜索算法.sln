@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "10_二分搜索算法", "10_二分搜索算法.vcxproj", "{4227DE93-71D6-4637-9919-0024C06293EF}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "06_栈", "..\06_栈\06_栈.vcxproj", "{B1C4854E-0573-415C-BF2F-7D072CFC973F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Debug|x64.ActiveCfg = Debug|x64
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Debug|x64.Build.0 = Debug|x64
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Debug|x86.ActiveCfg = Debug|Win32
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Debug|x86.Build.0 = Debug|Win32
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Release|x64.ActiveCfg = Release|x64
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Release|x64.Build.0 = Release|x64
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Release|x86.ActiveCfg = Release|Win32
+		{4227DE93-71D6-4637-9919-0024C06293EF}.Release|x86.Build.0 = Release|Win32
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Debug|x64.ActiveCfg = Debug|x64
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Debug|x64.Build.0 = Debug|x64
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Debug|x86.ActiveCfg = Debug|Win32
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Debug|x86.Build.0 = Debug|Win32
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Release|x64.ActiveCfg = Release|x64
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Release|x64.Build.0 = Release|x64
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Release|x86.ActiveCfg = Release|Win32
+		{B1C4854E-0573-415C-BF2F-7D072CFC973F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4818297A-1617-4BCC-9C68-452D9D15238B}
+	EndGlobalSection
+EndGlobal
