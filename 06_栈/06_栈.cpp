@@ -1,4 +1,5 @@
 #include<iostream>
+#include<algorithm>
 using namespace std;
 
 //À≥–Ú’ª C++»›∆˜  ≈‰∆˜ stack  push pop  top  empty  size
@@ -65,7 +66,8 @@ private:
 	void expand(int size)
 	{
 		int* p = new int[size];
-		memcpy(p, mpStack, mtop*sizeof(int));
+		//memcpy(p, mpStack, mtop*sizeof(int));
+		copy(mpStack, mpStack+mtop, p);
 		delete[]mpStack;
 		mpStack = p;
 		mcap = size;
