@@ -53,7 +53,90 @@ void ChoiceSort(int arr[], int size)
 	}
 }
 
+//插入排序算法  时间复杂度 ：最坏、平均O(n^2) 最好O(n)  空间复杂度：O(1)  稳定
 
+void InsertSort(int arr[], int size)
+{
+	for (int i = 1; i < size; i++)//O(n)
+	{
+		int val = arr[i];
+		int j = i - 1;
+		for (; j >= 0; j--)//O(n)
+		{
+			if (arr[j] <= val)
+			{
+				break;
+			}
+			arr[j + 1] = arr[j];
+		}
+		arr[j + 1] = val;
+	}
+}
+
+#if 0
+void InsertSort(int arr[], int size)
+{
+
+	for (int i = 1; i < size; i++)
+	{
+		int j = i;
+		//int val = arr[i];
+		while (j > 0 && arr[j] <= arr[j - 1])
+		{
+			int temp = arr[j];
+			arr[j] = arr[j - 1];
+			arr[j - 1] = temp;
+			j--;
+		}
+	}
+}
+#endif
+
+//希尔排序
+void ShellSort(int arr[], int size)
+{
+	for (int gap = size / 2; gap > 0; gap /= 2)
+	{
+		for (int i = gap; i < size; i++)//O(n)
+		{
+			int val = arr[i];
+			int j = i - gap;
+			for (; j >= 0; j-= gap)//O(n)
+			{
+				if (arr[j] <= val)
+				{
+					break;
+				}
+				arr[j + gap] = arr[j];
+			}
+			arr[j + gap] = val;
+		}
+	}
+	
+}
+
+#if 0
+void ShellSort(int arr[], int size)
+{
+	for (int gap = size / 2; gap > 0; gap /= 2)
+	{
+		for (int i = gap; i < size; i++)
+		{
+			int j = i;
+			//int val = arr[i];
+			while (j >= gap && arr[j] < arr[j - gap])
+			{
+				int temp = arr[j];
+				arr[j] = arr[j - gap];
+				arr[j - gap] = temp;
+				j-=gap;
+			}
+		}
+	}
+	
+}
+#endif
+#if 0
 int main()
 {
 	int arr[10];
@@ -70,11 +153,54 @@ int main()
 	}
 	cout << endl;
 
-	ChoiceSort(arr, 10);
+	ShellSort(arr, 10);
 
 	for (int v : arr)
 	{
 		cout << v << " ";
 	}
 	cout << endl;
+}
+#endif
+
+int main()
+{
+	const int COUNT = 100000;
+	int* arr = new int[COUNT];
+	int* brr = new int[COUNT];
+	int* crr = new int[COUNT];
+	int* drr = new int[COUNT];
+
+	srand(time(NULL));
+
+	for (int i = 0; i < COUNT; i++)
+	{
+		int val = rand() % COUNT;
+		arr[i] = val;
+		brr[i] = val;
+		crr[i] = val;
+		drr[i] = val;
+	}
+
+	clock_t begin, end;
+
+	begin = clock();
+	BubbleSort(arr, COUNT);
+	end = clock();
+	cout << "BubbleSort spend:" << (end - begin) * 1.0 / CLOCKS_PER_SEC << "s" << endl;
+
+	begin = clock();
+	ChoiceSort(brr, COUNT);
+	end = clock();
+	cout << "ChoiceSort spend:" << (end - begin) * 1.0 / CLOCKS_PER_SEC << "s" << endl;
+
+	begin = clock();
+	InsertSort(crr, COUNT);
+	end = clock();
+	cout << "InsertSort spend:" << (end - begin) * 1.0 / CLOCKS_PER_SEC << "s" << endl;
+
+	begin = clock();
+	ShellSort(drr, COUNT);
+	end = clock();
+	cout << "ShellSort spend:" << (end - begin) * 1.0 / CLOCKS_PER_SEC << "s" << endl;
 }
