@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "24_大数据top k-快排分割", "24_大数据top k-快排分割.vcxproj", "{B8C29071-4572-419E-803E-B3E9528290E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Debug|x64.ActiveCfg = Debug|x64
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Debug|x64.Build.0 = Debug|x64
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Debug|x86.ActiveCfg = Debug|Win32
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Debug|x86.Build.0 = Debug|Win32
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Release|x64.ActiveCfg = Release|x64
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Release|x64.Build.0 = Release|x64
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Release|x86.ActiveCfg = Release|Win32
+		{B8C29071-4572-419E-803E-B3E9528290E9}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA5BBF9A-C665-43C0-8890-0D3BBD862A94}
+	EndGlobalSection
+EndGlobal
